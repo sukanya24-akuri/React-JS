@@ -1,30 +1,24 @@
 import RestaurantCard from "./RestaurantCard";
-import { useEffect, useState } from "react";
+import {  useState } from "react";
 import Shimmer from "./Shimmer";
 import { Link } from "react-router-dom";
+import useOnlineStatus from "../utils/UseOnlineStatus";
+import useRestaurantCard from "../utils/useRestaurantCard";
 const Body = () => {
-  const [listOfRestaurant, setListOfRestaurant] = useState([]);
-  const[filterRestaurant,setFilterRestaurant]=useState([]);
+ const {
+    listOfRestaurant,
+    filterRestaurant,
+    setFilterRestaurant
+  } = useRestaurantCard();
   const [searchText, setSearchText] = useState("");
-  useEffect(() => {
-    fetchList();
-  }, []);
 
-  const fetchList = async () => {
-    const data = await fetch(
-      "https://www.swiggy.com/dapi/restaurants/list/v5?lat=17.4875418&lng=78.3953462&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
-    );
 
-    const json = await data.json();
 
-    console.log(json);
-
-    const restaurants =
-      json.data.cards[1].card.card.gridElements.infoWithStyle.restaurants;
-
-    setListOfRestaurant(restaurants);
-    setFilterRestaurant(restaurants);
-  };
+  const onlineStatus=useOnlineStatus();
+  if(onlineStatus===false)
+  {
+    return <h1>Looks Like you're office!! Please check you're internet connection</h1>
+  }
 
   return listOfRestaurant.length === 0 ? (
     <Shimmer />

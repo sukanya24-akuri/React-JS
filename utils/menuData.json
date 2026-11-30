@@ -1,37 +1,2145 @@
-
 {
-  "data": {
-    "cards": [
-      {},
-      {},
-      {
-        "card": {
+  "3194": {
+    "data": {
+      "cards": [
+        {
           "card": {
-            "info": {
-              "id": "6372",
-              "name": "Raja Rani Ruchulu",
-              "city": "Hyderabad",
-              "avgRating": 4.1,
-              "costForTwoMessage": "₹300 for two",
-              "cuisines": ["Biryani", "Andhra"]
+            "card": {
+              "info": {
+                "id": "3194",
+                "name": "KS Bakers",
+                "city": "Hyderabad",
+                "avgRating": 4.1,
+                "costForTwoMessage": "₹250 for two",
+                "cuisines": [
+                  "Bakery",
+                  "Pizzas",
+                  "Desserts",
+                  "Snacks",
+                  "Fast Food"
+                ]
+              }
             }
           }
         }
-      }
-    ],
-    "menuItems": [
-      {
-        "id": "item-1",
-        "name": "Chicken Biryani",
-        "price": 250,
-        "isVeg": false
-      },
-      {
-        "id": "item-2",
-        "name": "Veg Biryani",
-        "price": 180,
-        "isVeg": true
-      }
-    ]
+      ],
+      "menuItems": [
+        {
+          "id": "3194-item-1",
+          "name": "Veg Puff",
+          "price": 45,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-2",
+          "name": "Paneer Puff",
+          "price": 65,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-3",
+          "name": "Chocolate Pastry",
+          "price": 90,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-4",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-5",
+          "name": "Farmhouse Pizza",
+          "price": 279,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-6",
+          "name": "Chicken Pizza",
+          "price": 329,
+          "isVeg": false
+        },
+        {
+          "id": "3194-item-7",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-8",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-9",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-10",
+          "name": "French Fries",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-11",
+          "name": "Veg Wrap",
+          "price": 139,
+          "isVeg": true
+        },
+        {
+          "id": "3194-item-12",
+          "name": "Chicken Wrap",
+          "price": 179,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "438959": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "438959",
+                "name": "Olio - The Wood Fired Pizzeria",
+                "city": "Hyderabad",
+                "avgRating": 3.9,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Pizzas",
+                  "Pastas",
+                  "Italian",
+                  "Fast Food",
+                  "Snacks",
+                  "Beverages",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "438959-item-1",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-2",
+          "name": "Farmhouse Pizza",
+          "price": 279,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-3",
+          "name": "Chicken Pizza",
+          "price": 329,
+          "isVeg": false
+        },
+        {
+          "id": "438959-item-4",
+          "name": "White Sauce Pasta",
+          "price": 219,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-5",
+          "name": "Arrabbiata Pasta",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-6",
+          "name": "Chicken Alfredo Pasta",
+          "price": 279,
+          "isVeg": false
+        },
+        {
+          "id": "438959-item-7",
+          "name": "French Fries",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-8",
+          "name": "Veg Wrap",
+          "price": 139,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-9",
+          "name": "Chicken Wrap",
+          "price": 179,
+          "isVeg": false
+        },
+        {
+          "id": "438959-item-10",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-11",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-12",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-13",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-14",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "438959-item-15",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "8665": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "8665",
+                "name": "Baskin Robbins - Ice Cream Desserts",
+                "city": "Hyderabad",
+                "avgRating": 4.4,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Ice Cream",
+                  "Beverages"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "8665-item-1",
+          "name": "Vanilla Ice Cream",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "8665-item-2",
+          "name": "Chocolate Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "8665-item-3",
+          "name": "Mango Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "8665-item-4",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "8665-item-5",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "8665-item-6",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "492267": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "492267",
+                "name": "Chinese Wok",
+                "city": "Hyderabad",
+                "avgRating": 3.8,
+                "costForTwoMessage": "₹250 for two",
+                "cuisines": [
+                  "Chinese",
+                  "Asian",
+                  "Tibetan",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "492267-item-1",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "492267-item-2",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "492267-item-3",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "492267-item-4",
+          "name": "Veg Asian Bowl",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "492267-item-5",
+          "name": "Chicken Asian Bowl",
+          "price": 249,
+          "isVeg": false
+        },
+        {
+          "id": "492267-item-6",
+          "name": "Veg Steamed Momos",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "492267-item-7",
+          "name": "Chicken Momos",
+          "price": 169,
+          "isVeg": false
+        },
+        {
+          "id": "492267-item-8",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "492267-item-9",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "492267-item-10",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "754375": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "754375",
+                "name": "Wendy's Burgers",
+                "city": "Hyderabad",
+                "avgRating": 3.8,
+                "costForTwoMessage": "₹200 for two",
+                "cuisines": [
+                  "Burgers",
+                  "Fast Food",
+                  "wrap"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "754375-item-1",
+          "name": "Veg Burger",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "754375-item-2",
+          "name": "Paneer Burger",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "754375-item-3",
+          "name": "Chicken Burger",
+          "price": 189,
+          "isVeg": false
+        },
+        {
+          "id": "754375-item-4",
+          "name": "French Fries",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "754375-item-5",
+          "name": "Veg Wrap",
+          "price": 139,
+          "isVeg": true
+        },
+        {
+          "id": "754375-item-6",
+          "name": "Chicken Wrap",
+          "price": 179,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "35538": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "35538",
+                "name": "Sweet Truth - Cake and Desserts",
+                "city": "Hyderabad",
+                "avgRating": 4.0,
+                "costForTwoMessage": "₹450 for two",
+                "cuisines": [
+                  "Desserts",
+                  "Ice Cream",
+                  "Bakery",
+                  "Beverages"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "35538-item-1",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-2",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-3",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-4",
+          "name": "Vanilla Ice Cream",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-5",
+          "name": "Chocolate Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-6",
+          "name": "Mango Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-7",
+          "name": "Veg Puff",
+          "price": 45,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-8",
+          "name": "Paneer Puff",
+          "price": 65,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-9",
+          "name": "Chocolate Pastry",
+          "price": 90,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-10",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-11",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "35538-item-12",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "4123": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "4123",
+                "name": "Hotel Sitara Grand - Dhanturi Group of hotels",
+                "city": "Hyderabad",
+                "avgRating": 3.9,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Chinese",
+                  "South Indian",
+                  "Tandoor"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "4123-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "4123-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "4123-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "4123-item-4",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "4123-item-5",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "4123-item-6",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "4123-item-7",
+          "name": "Plain Dosa",
+          "price": 89,
+          "isVeg": true
+        },
+        {
+          "id": "4123-item-8",
+          "name": "Masala Dosa",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "4123-item-9",
+          "name": "Idli Sambar",
+          "price": 79,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "489242": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "489242",
+                "name": "Big Bowl",
+                "city": "Hyderabad",
+                "avgRating": 3.6,
+                "costForTwoMessage": "₹250 for two",
+                "cuisines": [
+                  "Chinese",
+                  "Tibetan",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "489242-item-1",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "489242-item-2",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "489242-item-3",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "489242-item-4",
+          "name": "Veg Steamed Momos",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "489242-item-5",
+          "name": "Chicken Momos",
+          "price": 169,
+          "isVeg": false
+        },
+        {
+          "id": "489242-item-6",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "489242-item-7",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "489242-item-8",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "76712": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "76712",
+                "name": "CakeZone Patisserie",
+                "city": "Hyderabad",
+                "avgRating": 4.2,
+                "costForTwoMessage": "₹200 for two",
+                "cuisines": [
+                  "Bakery",
+                  "Desserts",
+                  "Sweets",
+                  "Ice Cream"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "76712-item-1",
+          "name": "Veg Puff",
+          "price": 45,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-2",
+          "name": "Paneer Puff",
+          "price": 65,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-3",
+          "name": "Chocolate Pastry",
+          "price": 90,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-4",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-5",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-6",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-7",
+          "name": "Vanilla Ice Cream",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-8",
+          "name": "Chocolate Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "76712-item-9",
+          "name": "Mango Ice Cream",
+          "price": 119,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "832054": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "832054",
+                "name": "Grameen Kulfi",
+                "city": "Hyderabad",
+                "avgRating": 4.7,
+                "costForTwoMessage": "₹120 for two",
+                "cuisines": [
+                  "Ice Cream",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "832054-item-1",
+          "name": "Vanilla Ice Cream",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "832054-item-2",
+          "name": "Chocolate Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "832054-item-3",
+          "name": "Mango Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "832054-item-4",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "832054-item-5",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "832054-item-6",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "429123": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "429123",
+                "name": "Harley's Fine Baking",
+                "city": "Hyderabad",
+                "avgRating": 4.6,
+                "costForTwoMessage": "₹600 for two",
+                "cuisines": [
+                  "Bakery",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "429123-item-1",
+          "name": "Veg Puff",
+          "price": 45,
+          "isVeg": true
+        },
+        {
+          "id": "429123-item-2",
+          "name": "Paneer Puff",
+          "price": 65,
+          "isVeg": true
+        },
+        {
+          "id": "429123-item-3",
+          "name": "Chocolate Pastry",
+          "price": 90,
+          "isVeg": true
+        },
+        {
+          "id": "429123-item-4",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "429123-item-5",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "429123-item-6",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "189348": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "189348",
+                "name": "The Biryani Life",
+                "city": "Hyderabad",
+                "avgRating": 3.3,
+                "costForTwoMessage": "₹250 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Mughlai",
+                  "Lucknowi",
+                  "Hyderabadi",
+                  "Kebabs",
+                  "Desserts",
+                  "Beverages"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "189348-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "189348-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "189348-item-4",
+          "name": "Paneer Butter Masala",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-5",
+          "name": "Chicken Mughlai Biryani",
+          "price": 279,
+          "isVeg": false
+        },
+        {
+          "id": "189348-item-6",
+          "name": "Paneer Tikka",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-7",
+          "name": "Chicken Seekh Kebab",
+          "price": 249,
+          "isVeg": false
+        },
+        {
+          "id": "189348-item-8",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-9",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-10",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-11",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-12",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "189348-item-13",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "156452": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "156452",
+                "name": "The Good Bowl",
+                "city": "Hyderabad",
+                "avgRating": 3.9,
+                "costForTwoMessage": "₹400 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Pastas",
+                  "Punjabi",
+                  "Desserts",
+                  "Beverages"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "156452-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "156452-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "156452-item-4",
+          "name": "White Sauce Pasta",
+          "price": 219,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-5",
+          "name": "Arrabbiata Pasta",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-6",
+          "name": "Chicken Alfredo Pasta",
+          "price": 279,
+          "isVeg": false
+        },
+        {
+          "id": "156452-item-7",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-8",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-9",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-10",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-11",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "156452-item-12",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "832053": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "832053",
+                "name": "NIC Ice Creams",
+                "city": "Hyderabad",
+                "avgRating": 4.4,
+                "costForTwoMessage": "₹120 for two",
+                "cuisines": [
+                  "Ice Cream",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "832053-item-1",
+          "name": "Vanilla Ice Cream",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "832053-item-2",
+          "name": "Chocolate Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "832053-item-3",
+          "name": "Mango Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "832053-item-4",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "832053-item-5",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "832053-item-6",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "324758": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "324758",
+                "name": "Natural Ice Cream",
+                "city": "Hyderabad",
+                "avgRating": 4.5,
+                "costForTwoMessage": "₹150 for two",
+                "cuisines": [
+                  "Ice Cream",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "324758-item-1",
+          "name": "Vanilla Ice Cream",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "324758-item-2",
+          "name": "Chocolate Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "324758-item-3",
+          "name": "Mango Ice Cream",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "324758-item-4",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "324758-item-5",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "324758-item-6",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "62865": {
+    "data": {
+      "cards": [
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "62865",
+                "name": "LunchBox - Meals and Thalis",
+                "city": "Hyderabad",
+                "avgRating": 4.1,
+                "costForTwoMessage": "₹200 for two",
+                "cuisines": [
+                  "Thalis",
+                  "North Indian",
+                  "Biryani",
+                  "South Indian",
+                  "Desserts",
+                  "Beverages"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "62865-item-1",
+          "name": "Dal Makhani",
+          "price": 189,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-2",
+          "name": "Paneer Butter Masala",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-3",
+          "name": "Butter Chicken",
+          "price": 279,
+          "isVeg": false
+        },
+        {
+          "id": "62865-item-4",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-5",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "62865-item-6",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "62865-item-7",
+          "name": "Plain Dosa",
+          "price": 89,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-8",
+          "name": "Masala Dosa",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-9",
+          "name": "Idli Sambar",
+          "price": 79,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-10",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-11",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-12",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-13",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-14",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "62865-item-15",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "1854": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "1854",
+                "name": "Paradise Biryani",
+                "city": "Hyderabad",
+                "avgRating": 4.2,
+                "costForTwoMessage": "₹400 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Kebabs",
+                  "North Indian",
+                  "Hyderabadi"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "1854-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "1854-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "1854-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "1854-item-4",
+          "name": "Paneer Tikka",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "1854-item-5",
+          "name": "Chicken Seekh Kebab",
+          "price": 249,
+          "isVeg": false
+        },
+        {
+          "id": "1854-item-6",
+          "name": "Dal Makhani",
+          "price": 189,
+          "isVeg": true
+        },
+        {
+          "id": "1854-item-7",
+          "name": "Paneer Butter Masala",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "1854-item-8",
+          "name": "Butter Chicken",
+          "price": 279,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "17097": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "17097",
+                "name": "KFC",
+                "city": "Hyderabad",
+                "avgRating": 4.0,
+                "costForTwoMessage": "₹400 for two",
+                "cuisines": [
+                  "Burgers",
+                  "Fast Food",
+                  "Rolls & Wraps"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "17097-item-1",
+          "name": "Veg Burger",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "17097-item-2",
+          "name": "Paneer Burger",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "17097-item-3",
+          "name": "Chicken Burger",
+          "price": 189,
+          "isVeg": false
+        },
+        {
+          "id": "17097-item-4",
+          "name": "French Fries",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "17097-item-5",
+          "name": "Veg Wrap",
+          "price": 139,
+          "isVeg": true
+        },
+        {
+          "id": "17097-item-6",
+          "name": "Chicken Wrap",
+          "price": 179,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "408180": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "408180",
+                "name": "Pizza Hut",
+                "city": "Hyderabad",
+                "avgRating": 4.3,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Pizzas"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "408180-item-1",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "408180-item-2",
+          "name": "Farmhouse Pizza",
+          "price": 279,
+          "isVeg": true
+        },
+        {
+          "id": "408180-item-3",
+          "name": "Chicken Pizza",
+          "price": 329,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "363823": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "363823",
+                "name": "Wow! Momo",
+                "city": "Hyderabad",
+                "avgRating": 3.9,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Momos",
+                  "Chinese",
+                  "fastfood",
+                  "Asian",
+                  "Beverages"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "363823-item-1",
+          "name": "Veg Steamed Momos",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "363823-item-2",
+          "name": "Chicken Momos",
+          "price": 169,
+          "isVeg": false
+        },
+        {
+          "id": "363823-item-3",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "363823-item-4",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "363823-item-5",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "363823-item-6",
+          "name": "Veg Asian Bowl",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "363823-item-7",
+          "name": "Chicken Asian Bowl",
+          "price": 249,
+          "isVeg": false
+        },
+        {
+          "id": "363823-item-8",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "363823-item-9",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "363823-item-10",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "6372": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "6372",
+                "name": "Raja Rani Ruchulu",
+                "city": "Hyderabad",
+                "avgRating": 4.1,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Andhra",
+                  "Chinese",
+                  "South Indian",
+                  "Tandoor"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "6372-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "6372-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "6372-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "6372-item-4",
+          "name": "Andhra Veg Meal",
+          "price": 190,
+          "isVeg": true
+        },
+        {
+          "id": "6372-item-5",
+          "name": "Gongura Chicken",
+          "price": 280,
+          "isVeg": false
+        },
+        {
+          "id": "6372-item-6",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "6372-item-7",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "6372-item-8",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "6372-item-9",
+          "name": "Plain Dosa",
+          "price": 89,
+          "isVeg": true
+        },
+        {
+          "id": "6372-item-10",
+          "name": "Masala Dosa",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "6372-item-11",
+          "name": "Idli Sambar",
+          "price": 79,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "23696": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "23696",
+                "name": "McDonald's",
+                "city": "Hyderabad",
+                "avgRating": 4.1,
+                "costForTwoMessage": "₹400 for two",
+                "cuisines": [
+                  "Burgers",
+                  "Beverages",
+                  "Cafe",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "23696-item-1",
+          "name": "Veg Burger",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-2",
+          "name": "Paneer Burger",
+          "price": 159,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-3",
+          "name": "Chicken Burger",
+          "price": 189,
+          "isVeg": false
+        },
+        {
+          "id": "23696-item-4",
+          "name": "Cold Coffee",
+          "price": 99,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-5",
+          "name": "Lime Soda",
+          "price": 69,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-6",
+          "name": "Chocolate Milkshake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-7",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-8",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "23696-item-9",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "1075988": {
+    "data": {
+      "cards": [
+     
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "1075988",
+                "name": "The Homely Bowls",
+                "city": "Hyderabad",
+                "avgRating": 3.8,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "North Indian"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "1075988-item-1",
+          "name": "Dal Makhani",
+          "price": 189,
+          "isVeg": true
+        },
+        {
+          "id": "1075988-item-2",
+          "name": "Paneer Butter Masala",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "1075988-item-3",
+          "name": "Butter Chicken",
+          "price": 279,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "1412686": {
+    "data": {
+      "cards": [
+  
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "1412686",
+                "name": "Yummy Bee",
+                "city": "Hyderabad",
+                "avgRating": 4.3,
+                "costForTwoMessage": "₹800 for two",
+                "cuisines": [
+                  "Bakery",
+                  "Pizzas",
+                  "Cafe",
+                  "Cakes",
+                  "Continental",
+                  "Mexican",
+                  "Rice Bowls",
+                  "Desserts"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "1412686-item-1",
+          "name": "Veg Puff",
+          "price": 45,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-2",
+          "name": "Paneer Puff",
+          "price": 65,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-3",
+          "name": "Chocolate Pastry",
+          "price": 90,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-4",
+          "name": "Margherita Pizza",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-5",
+          "name": "Farmhouse Pizza",
+          "price": 279,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-6",
+          "name": "Chicken Pizza",
+          "price": 329,
+          "isVeg": false
+        },
+        {
+          "id": "1412686-item-7",
+          "name": "Veg Burrito Bowl",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-8",
+          "name": "Chicken Burrito",
+          "price": 249,
+          "isVeg": false
+        },
+        {
+          "id": "1412686-item-9",
+          "name": "Chocolate Brownie",
+          "price": 119,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-10",
+          "name": "Choco Lava Cake",
+          "price": 129,
+          "isVeg": true
+        },
+        {
+          "id": "1412686-item-11",
+          "name": "Cheesecake",
+          "price": 159,
+          "isVeg": true
+        }
+      ]
+    }
+  },
+  "1161763": {
+    "data": {
+      "cards": [
+    
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "1161763",
+                "name": "Jalapenos Mexican Kitchen",
+                "city": "Hyderabad",
+                "avgRating": 4.3,
+                "costForTwoMessage": "₹470 for two",
+                "cuisines": [
+                  "American",
+                  "Mexican",
+                  "Salads",
+                  "Healthy Food"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "1161763-item-1",
+          "name": "Loaded Nachos",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "1161763-item-2",
+          "name": "Chicken Tex-Mex Bowl",
+          "price": 249,
+          "isVeg": false
+        },
+        {
+          "id": "1161763-item-3",
+          "name": "Veg Burrito Bowl",
+          "price": 199,
+          "isVeg": true
+        },
+        {
+          "id": "1161763-item-4",
+          "name": "Chicken Burrito",
+          "price": 249,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "292360": {
+    "data": {
+      "cards": [
+
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "292360",
+                "name": "Raju Gari Biryani",
+                "city": "Hyderabad",
+                "avgRating": 3.6,
+                "costForTwoMessage": "₹200 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Snacks",
+                  "Chinese",
+                  "Mughlai"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "292360-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "292360-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "292360-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "292360-item-4",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "292360-item-5",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "292360-item-6",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "292360-item-7",
+          "name": "Paneer Butter Masala",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "292360-item-8",
+          "name": "Chicken Mughlai Biryani",
+          "price": 279,
+          "isVeg": false
+        }
+      ]
+    }
+  },
+  "120129": {
+    "data": {
+      "cards": [
+  
+        {
+          "card": {
+            "card": {
+              "info": {
+                "id": "120129",
+                "name": "Shah Ghouse Hotel & Restaurant",
+                "city": "Hyderabad",
+                "avgRating": 4.1,
+                "costForTwoMessage": "₹300 for two",
+                "cuisines": [
+                  "Biryani",
+                  "Chinese",
+                  "Mughlai",
+                  "Tandoor"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": "120129-item-1",
+          "name": "Veg Biryani",
+          "price": 180,
+          "isVeg": true
+        },
+        {
+          "id": "120129-item-2",
+          "name": "Chicken Biryani",
+          "price": 250,
+          "isVeg": false
+        },
+        {
+          "id": "120129-item-3",
+          "name": "Egg Biryani",
+          "price": 220,
+          "isVeg": false
+        },
+        {
+          "id": "120129-item-4",
+          "name": "Veg Hakka Noodles",
+          "price": 179,
+          "isVeg": true
+        },
+        {
+          "id": "120129-item-5",
+          "name": "Veg Fried Rice",
+          "price": 169,
+          "isVeg": true
+        },
+        {
+          "id": "120129-item-6",
+          "name": "Chicken Manchurian",
+          "price": 229,
+          "isVeg": false
+        },
+        {
+          "id": "120129-item-7",
+          "name": "Paneer Butter Masala",
+          "price": 229,
+          "isVeg": true
+        },
+        {
+          "id": "120129-item-8",
+          "name": "Chicken Mughlai Biryani",
+          "price": 279,
+          "isVeg": false
+        }
+      ]
+    }
   }
 }

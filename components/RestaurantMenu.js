@@ -1,47 +1,51 @@
-import { useEffect, useState } from "react";
+
 import Shimmer from "./Shimmer";
 import { useParams } from "react-router-dom";
-import { MENU_URL } from "../utils/constants";
+
+import useRestaurantMenu from "../utils/UseRestaurantMenu";
 
 const RestaurantMenu = () => {
-  const [resInfo, setRestInfo] = useState(null);
-  const {resId}=useParams();
-  useEffect(() => {
-    fetchMenu();
-  }, []);
+ const {resId}=useParams();
+  // useEffect(() => {
+  //   fetchMenu();
+  // }, [resId]);
 
-  const fetchMenu = async () => {
-    try {
-   
-const data = await fetch(MENU_URL+{resId});
- const json=await data.json();
- console.log(json);
- setRestInfo(json.data);
+  // const fetchMenu = async () => {
+  //   const restaurantData=menuData[resId];
+  //   if(!restaurantData)
+  //   {
+  //     console.log("Restaurant not found");
+  //     setRestInfo("NOT_FOUND");
+  //   }
+  //   setRestInfo(restaurantData.data);
+  // }
+const resInfo=useRestaurantMenu(resId);
 
-if (!data.ok) {
-  throw new Error(`HTTP error: ${data.status}`);
-}
-
-} catch (error) {
-    console.error("Failed to fetch menu:", error);
-  }
-  };
   if (resInfo === null) {
     return <Shimmer />;
   }
-  // const { name, avgRating } = resInfo?.cards[2]?.card?.card?.info;
-  const {itemcards} =
-    resInfo?.cards[2]?.groupedCard?.cardGroupedMap?.REGULAR?.cards[1]?.card?.card?.categoriesss;
-console.log(itemcards);
+   if (resInfo === "NOT_FOUND") {
+    return <h2>Restaurant not found!</h2>;
+  }
+  
+    const { name, avgRating, costForTwoMessage, cuisines } =
+    resInfo.cards[0].card.card.info;
+
+  // Menu items
+  const itemCards = resInfo.menuItems;
   return (
     <div className="menu">
+      <h2>{name}</h2>
+      <h3>Rating:{avgRating}</h3>
+      <h4>{costForTwoMessage}</h4>
+      <h4>{cuisines.join(", ")}</h4>
       <h2>Menu</h2>
-     <ui>
-            {itemcards.map((item)=>(
-              <li key={item.card.info.id}>{item.card.info.name}</li>
+     <ul>
+            {itemCards.map((item)=>(
+              <li key={item.id}>{item.name}- ₹{item.price}</li>
               ))}
       
-     </ui>
+     </ul>
     </div>
   );
 };
