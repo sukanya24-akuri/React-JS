@@ -24,17 +24,17 @@ const Body = () => {
     <Shimmer />
   ) : (
     <div className="body">
-      <div className="filter">
-        <div className="search">
+      <div className="filter flex">
+        <div className=" search p-4 m-4">
           <input
             type="text"
-            className="search-box"
+            className="border border-solid border-black"
             value={searchText}
             onChange={(e) => {
               setSearchText(e.target.value);
             }}
           />
-          <button
+          <button className="px-3 bg-green-100 m-4 py-2 rounded-lg w-35"
             onClick={() => {
               const filteredText = listOfRestaurant.filter((res) =>
                 res.info.name.toLowerCase().includes(searchText.toLowerCase())
@@ -45,7 +45,8 @@ const Body = () => {
             search
           </button>
         </div>
-        <button
+         <div className=" search p-4 m-4 flex items-center ">
+        <button className="px-3 bg-gray-100 m-4 py-2 rounded-lg"
           onClick={() => {
             const filter = listOfRestaurant.filter((res) => res.info.avgRating > 4);
             setFilterRestaurant(filter);
@@ -53,8 +54,9 @@ const Body = () => {
         >
           Top Rated Restaurants
         </button>
+        </div>
       </div>
-      <div className="restaurant-container">
+      <div className="flex flex-wrap">
         {filterRestaurant.map((restaurant) => (
           <Link  key={restaurant.info.id} to={"/restaurant/"+restaurant.info.id}>
           <RestaurantCard resData={restaurant} />

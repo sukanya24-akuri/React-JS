@@ -25,7 +25,7 @@ const resInfo=useRestaurantMenu(resId);
     return <Shimmer />;
   }
    if (resInfo === "NOT_FOUND") {
-    return <h2>Restaurant not found!</h2>;
+    return <h2 className=" p-10 m-10 text-3xl text-red-600"> 404- Restaurant Menu Doesn't Exist!</h2>;
   }
   
     const { name, avgRating, costForTwoMessage, cuisines } =
@@ -34,13 +34,13 @@ const resInfo=useRestaurantMenu(resId);
   // Menu items
   const itemCards = resInfo.menuItems;
   return (
-    <div className="menu">
-      <h2>{name}</h2>
-      <h3>Rating:{avgRating}</h3>
-      <h4>{costForTwoMessage}</h4>
-      <h4>{cuisines.join(", ")}</h4>
-      <h2>Menu</h2>
-     <ul>
+    <div className="p-4 m-4 ">
+      <h2 className="font-mono font-bold text-2xl py-4 ">{name}</h2>
+      <h3 className="py-1">Rating : {avgRating}</h3>
+      <h4 className="py-1">Cose of Two : {costForTwoMessage}</h4>
+      <h4 className="py-1">Cuisines : {cuisines.join(", ")}</h4>
+      <h2 className=" font py-4">Menu</h2>
+     <ul className="list-disc pl-5">
             {itemCards.map((item)=>(
               <li key={item.id}>{item.name}- ₹{item.price}</li>
               ))}

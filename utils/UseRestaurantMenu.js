@@ -15,6 +15,7 @@ if(!data)
     {
       console.log("Restaurant not found");
       setRestInfo("NOT_FOUND");
+      return;
     }
 
 setRestInfo(data.data);

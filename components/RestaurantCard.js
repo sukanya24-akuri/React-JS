@@ -5,12 +5,12 @@ const RestaurantCard=(props)=>{
   const{info}=resData;
 
     return(
-        <div className="res-card">
-        <img className="res-logo"
-alt="res-logo"
+        <div className="p-4 m-3 w-[250px] bg-gray-100 rounded-lg h-[450px] hover:bg-gray-200">
+        <img className="res-logo rounded-lg w-[320px] h-[200px] "
+alt="res-logo" 
 src={ RESTAURANT_IMAGE + info.cloudinaryImageId }         />
   
-        <h3>{info.name}</h3>
+        <h3 className="font-bold py-2 text-lg">{info.name}</h3>
         <h4>{info.cuisines.join(", "
         )}</h4>
         <h5>{info.sla.slaString} delivery time</h5>
