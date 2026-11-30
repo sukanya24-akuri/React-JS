@@ -20,3 +20,14 @@ src={ RESTAURANT_IMAGE + info.cloudinaryImageId }         />
     );
 };
 export default RestaurantCard;
+
+export const withPromotedLabel=(RestaurantCard)=>{
+  return (props)=>{
+    return(
+      <div>
+        <label className="absolute p-2 m-3 rounded-lg bg-blue-500/90 text-white">Promoted</label>
+        <RestaurantCard {...props}/>
+      </div>
+    )
+  }
+}

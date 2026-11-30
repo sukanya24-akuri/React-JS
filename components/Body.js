@@ -1,4 +1,4 @@
-import RestaurantCard from "./RestaurantCard";
+import RestaurantCard,{withPromotedLabel} from "./RestaurantCard";
 import {  useState } from "react";
 import Shimmer from "./Shimmer";
 import { Link } from "react-router-dom";
@@ -12,7 +12,7 @@ const Body = () => {
   } = useRestaurantCard();
   const [searchText, setSearchText] = useState("");
 
-
+const RestaurantWithPromotedLabel= withPromotedLabel(RestaurantCard);
 
   const onlineStatus=useOnlineStatus();
   if(onlineStatus===false)
@@ -59,7 +59,14 @@ const Body = () => {
       <div className="flex flex-wrap">
         {filterRestaurant.map((restaurant) => (
           <Link  key={restaurant.info.id} to={"/restaurant/"+restaurant.info.id}>
-          <RestaurantCard resData={restaurant} />
+            
+               { restaurant.info.isOpen?(<RestaurantWithPromotedLabel resData={restaurant}/>):(
+                 <RestaurantCard resData={restaurant} />
+               )
+              }
+              
+            
+         
           </Link>
         ))}
       </div>
