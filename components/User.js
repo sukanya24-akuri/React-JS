@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import UserContext from "../utils/UserContext";
 
 const User=(props)=>{
 
@@ -20,6 +21,17 @@ const User=(props)=>{
             <h1>Name: {props.name}</h1>
             <h2>Location: {props.location}</h2>
             <h3>Contact Email : {props.email}</h3>
+               <div>
+            Logged User: 
+            <UserContext.Consumer>
+                {({loggedUser})=>(
+                    <h1 className="text-xl font-bold">
+                        {loggedUser}
+                    </h1>
+                )
+                }
+            </UserContext.Consumer>
+           </div>
         </div>
     )
 }

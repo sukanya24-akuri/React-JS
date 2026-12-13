@@ -4,3 +4,6 @@ export const RESTAURANT_IMAGE =
   "https://media-assets.swiggy.com/swiggy/image/upload/";
 
   export const MENU_URL= "https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=17.4883816&lng=78.4109143&restaurantId=";
+
+
+  export const R_M="https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=17.4883816&lng=78.4109143&restaurantId=65882&catalog_qa=undefined&submitAction=ENTER"

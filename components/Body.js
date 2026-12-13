@@ -1,9 +1,10 @@
 import RestaurantCard,{withPromotedLabel} from "./RestaurantCard";
-import {  useState } from "react";
+import {  useContext, useState } from "react";
 import Shimmer from "./Shimmer";
 import { Link } from "react-router-dom";
 import useOnlineStatus from "../utils/UseOnlineStatus";
 import useRestaurantCard from "../utils/useRestaurantCard";
+import UserContext from "../utils/UserContext";
 const Body = () => {
  const {
     listOfRestaurant,
@@ -11,6 +12,7 @@ const Body = () => {
     setFilterRestaurant
   } = useRestaurantCard();
   const [searchText, setSearchText] = useState("");
+  const{loggedUser,setUserName}=useContext(UserContext);
 
 const RestaurantWithPromotedLabel= withPromotedLabel(RestaurantCard);
 
@@ -54,6 +56,14 @@ const RestaurantWithPromotedLabel= withPromotedLabel(RestaurantCard);
         >
           Top Rated Restaurants
         </button>
+        </div>
+        <div className=" search p-4 m-4 flex items-center ">
+          <label>Logged User: </label>
+          <input className=" border border-black p-2"
+          value={loggedUser}
+          onChange={(e)=>setUserName(e.target.value)}
+          />
+      
         </div>
       </div>
       <div className="flex flex-wrap">

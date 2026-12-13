@@ -1,4 +1,5 @@
 import React from "react";
+import UserContext from "../utils/UserContext";
 
 class UserClass extends React.Component
 {
@@ -17,12 +18,12 @@ class UserClass extends React.Component
     }
    async componentDidMount()
     {
-        // const data=await fetch("https://api.github.com/users/sukanya24-akuri");
-        // const json= await data.json();
+        const data=await fetch("https://api.github.com/users/sukanya24-akuri");
+        const json= await data.json();
        
-        // this.setState({
-        //     userInfo:json,
-        // });
+        this.setState({
+            userInfo:json,
+        });
         //  console.log(json);
        this.timer= setInterval(()=>{
          // console.log( "Namaste React")
@@ -48,6 +49,7 @@ return(
             <h1>Name: {name}</h1>
             <h2>Created At: {created_at}</h2>
            <h2>Bio: {bio}</h2>
+        
         </div>
     );
  }

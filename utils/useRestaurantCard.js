@@ -16,6 +16,9 @@ const fetchList= async ()=>{
      const data = await fetch(
       "https://www.swiggy.com/dapi/restaurants/list/v5?lat=17.4875418&lng=78.3953462&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
     );
+
+  
+
     const json= await data.json();
 
      const restaurants =

@@ -1,8 +1,11 @@
 
+import { useContext } from "react";
 import { RESTAURANT_IMAGE } from "../utils/constants";
+import UserContext from "../utils/UserContext";
 const RestaurantCard=(props)=>{
   const{resData}=props;
   const{info}=resData;
+  const {loggedUser}=useContext(UserContext);
 
     return(
         <div className="p-4 m-3 w-[250px] bg-gray-100 rounded-lg h-[450px] hover:bg-gray-200">
@@ -16,6 +19,7 @@ src={ RESTAURANT_IMAGE + info.cloudinaryImageId }         />
         <h5>{info.sla.slaString} delivery time</h5>
         <h5>{info.avgRating} stars</h5>
         <h5>{info.costForTwo}</h5>
+        <h5>{loggedUser}</h5>
         </div>
     );
 };

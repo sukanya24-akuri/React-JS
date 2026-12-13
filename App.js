@@ -1,4 +1,4 @@
-import React, { lazy, Suspense } from "react";
+import React, { lazy, Suspense, useEffect, useState } from "react";
 import ReactDOM from "react-dom/client";
 
 import Header from "./components/Header";
@@ -9,6 +9,8 @@ import Contact from "./components/Contact";
 import Error from "./components/Error";
 import Shimmer from "./components/Shimmer";
 import RestaurantMenu from "./components/RestaurantMenu";
+import RestaurantMenuJson from "./components/RestaurantMenuJson";
+import UserContext from "./utils/UserContext";
 //import Grocery from "./components/Grocery";
 /**
  *
@@ -23,13 +25,25 @@ import RestaurantMenu from "./components/RestaurantMenu";
  */
 //lazy Loading,chunking,dymanic loading,ondemand loading
 
+
 const Grocery = lazy(()=>import("./components/Grocery"));
 const AppLayout = () => {
+
+  const[userName,setUserName]=useState();
+
+  useEffect(()=>{
+ const data={
+  name:"Sukanya"
+ };
+ setUserName(data.name);
+  },[]);
   return (
+    <UserContext.Provider value={{loggedUser: userName,setUserName}}>
     <div className="app">
       <Header />
       <Outlet />
     </div>
+    </UserContext.Provider>
   );
 };
 const router = createBrowserRouter([
@@ -56,6 +70,10 @@ const router = createBrowserRouter([
     {
       path:"/restaurant/:resId",
       element:<RestaurantMenu/>,
+    },
+    {
+      path: "/menu-json",
+      element: <RestaurantMenuJson />,
     },
   ],
   errorElement:<Error/>

@@ -19,6 +19,7 @@ class AboutUs extends React.Component{
         console.log("parent render")
         return(
 <User name={"Lalli (CC)"} location={"Banglore"} email={"lalli@namaste.com"} />
+
         );
     }
 }
