@@ -1,11 +1,13 @@
-
 import Shimmer from "./Shimmer";
 import { useParams } from "react-router-dom";
 
 import useRestaurantMenu from "../utils/UseRestaurantMenu";
+import { useDispatch } from "react-redux";
+import { addItem } from "../redux/cartSlice";
 
 const RestaurantMenu = () => {
- const {resId}=useParams();
+    const dispatch = useDispatch();
+  const { resId } = useParams();
   // useEffect(() => {
   //   fetchMenu();
   // }, [resId]);
@@ -19,17 +21,27 @@ const RestaurantMenu = () => {
   //   }
   //   setRestInfo(restaurantData.data);
   // }
-const resInfo=useRestaurantMenu(resId);
+  const resInfo = useRestaurantMenu(resId);
 
   if (resInfo === null) {
     return <Shimmer />;
   }
-   if (resInfo === "NOT_FOUND") {
-    return <h2 className=" p-10 m-10 text-3xl text-red-600"> 404- Restaurant Menu Doesn't Exist!</h2>;
+  if (resInfo === "NOT_FOUND") {
+    return (
+      <h2 className=" p-10 m-10 text-3xl text-red-600">
+        {" "}
+        404- Restaurant Menu Doesn't Exist!
+      </h2>
+    );
   }
-  
-    const { name, avgRating, costForTwoMessage, cuisines } =
+
+  const { name, avgRating, costForTwoMessage, cuisines } =
     resInfo.cards[0].card.card.info;
+
+
+  const handleItems = (item) => {
+    dispatch(addItem(item));
+  };
 
   // Menu items
   const itemCards = resInfo.menuItems;
@@ -40,12 +52,26 @@ const resInfo=useRestaurantMenu(resId);
       <h4 className="py-1">Cose of Two : {costForTwoMessage}</h4>
       <h4 className="py-1">Cuisines : {cuisines.join(", ")}</h4>
       <h2 className=" font py-4">Menu</h2>
-     <ul className="list-disc pl-5">
-            {itemCards.map((item)=>(
-              <li key={item.id}>{item.name}- ₹{item.price}</li>
-              ))}
-      
-     </ul>
+
+      <div className="flex flex-col items-left gap-3">
+        {itemCards.map((item) => (
+          <div
+            key={item.id}
+            className="flex items-center justify-between w-96 p-3 border rounded-l shadow-md bg-gray-300"
+          >
+            <span className="font-medium">
+              {item.name} - ₹{item.price}
+            </span>
+
+            <button
+              className="px-3 py-1 rounded-lg bg-black text-white shadow-lg"
+              onClick={() => handleItems(item)}
+            >
+              ADD +
+            </button>
+          </div>
+        ))}
+      </div>
     </div>
   );
 };

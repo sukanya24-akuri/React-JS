@@ -11,6 +11,9 @@ import Shimmer from "./components/Shimmer";
 import RestaurantMenu from "./components/RestaurantMenu";
 import RestaurantMenuJson from "./components/RestaurantMenuJson";
 import UserContext from "./utils/UserContext";
+import { Provider } from "react-redux";
+import appStore from "./redux/appStore";
+import Cart from "./components/Cart";
 //import Grocery from "./components/Grocery";
 /**
  *
@@ -38,12 +41,14 @@ const AppLayout = () => {
  setUserName(data.name);
   },[]);
   return (
+    <Provider store={appStore}>
     <UserContext.Provider value={{loggedUser: userName,setUserName}}>
     <div className="app">
       <Header />
       <Outlet />
     </div>
     </UserContext.Provider>
+    </Provider>
   );
 };
 const router = createBrowserRouter([
@@ -75,6 +80,12 @@ const router = createBrowserRouter([
       path: "/menu-json",
       element: <RestaurantMenuJson />,
     },
+    {
+      path: "/cart",
+      element: <Cart/>
+    },
+
+  
   ],
   errorElement:<Error/>
 }

@@ -20,6 +20,7 @@ src={ RESTAURANT_IMAGE + info.cloudinaryImageId }         />
         <h5>{info.avgRating} stars</h5>
         <h5>{info.costForTwo}</h5>
         <h5>{loggedUser}</h5>
+
         </div>
     );
 };
