@@ -56,6 +56,7 @@ const RestaurantMenu = () => {
       <div className="flex flex-col items-left gap-3">
         {itemCards.map((item) => (
           <div
+          data-testid="foodItems"
             key={item.id}
             className="flex items-center justify-between w-96 p-3 border rounded-l shadow-md bg-gray-300"
           >

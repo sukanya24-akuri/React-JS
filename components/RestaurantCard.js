@@ -4,11 +4,12 @@ import { RESTAURANT_IMAGE } from "../utils/constants";
 import UserContext from "../utils/UserContext";
 const RestaurantCard=(props)=>{
   const{resData}=props;
+//  console.log(resData);
   const{info}=resData;
   const {loggedUser}=useContext(UserContext);
 
     return(
-        <div className="p-4 m-3 w-[250px] bg-gray-100 rounded-lg h-[450px] hover:bg-gray-200">
+        <div data-testid="resCard" className="p-4 m-3 w-[250px] bg-gray-100 rounded-lg h-[450px] hover:bg-gray-200">
         <img className="res-logo rounded-lg w-[320px] h-[200px] "
 alt="res-logo" 
 src={ RESTAURANT_IMAGE + info.cloudinaryImageId }         />

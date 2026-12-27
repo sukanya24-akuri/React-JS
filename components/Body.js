@@ -30,6 +30,7 @@ const RestaurantWithPromotedLabel= withPromotedLabel(RestaurantCard);
         <div className=" search p-4 m-4">
           <input
             type="text"
+            data-testid="searchInput"
             className="border border-solid border-black"
             value={searchText}
             onChange={(e) => {
